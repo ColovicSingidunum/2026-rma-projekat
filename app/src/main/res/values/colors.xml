@@ -14,8 +14,11 @@
     <color name="text_secondary">#8A93A3</color>
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
+    <color name="status_free">#98C379</color>
     <color name="status_free_bg">#2B3327</color>
+    <color name="status_busy">#E06C75</color>
     <color name="status_busy_bg">#36262A</color>
+    <color name="status_warn">#D19A66</color>
     <color name="status_warn_bg">#332B22</color>
     <color name="status_neutral">#8A93A3</color>
     <color name="status_neutral_bg">#2C313C</color>

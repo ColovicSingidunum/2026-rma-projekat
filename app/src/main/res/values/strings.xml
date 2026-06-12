@@ -1,8 +1,40 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Self Storage</string>
+    <string name="tab_login">Prijava</string>
+    <string name="tab_register">Registracija</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Lozinka</string>
+    <string name="hint_ime">Ime</string>
+    <string name="hint_prezime">Prezime</string>
+    <string name="hint_telefon">Telefon</string>
+    <string name="action_login">Prijavi se</string>
+    <string name="action_register">Registruj se</string>
+    <string name="auth_welcome">Self Storage</string>
+    <string name="auth_subtitle">Iznajmljivanje skladišnih jedinica</string>
+    <string name="error_fields_required">Popunite sva polja</string>
+    <string name="error_login_failed">Neispravan email ili lozinka</string>
+    <string name="action_login_menu">Prijava</string>
+    <string name="label_status">Status: %1$s</string>
     <string name="action_ok">U redu</string>
     <string name="loading">Učitavanje…</string>
     <string name="error_generic">Došlo je do greške</string>
     <string name="error_network">Nema veze sa serverom</string>
+    <string name="error_email_required">Unesite email</string>
+    <string name="error_email_invalid">Neispravan format email-a</string>
+    <string name="error_password_required">Unesite lozinku</string>
+    <string name="error_password_short">Lozinka mora imati bar 6 karaktera</string>
+    <string name="error_ime_required">Unesite ime</string>
+    <string name="error_prezime_required">Unesite prezime</string>
+    <string name="error_telefon_required">Unesite telefon</string>
+    <string name="status_free">Slobodna</string>
+    <string name="status_reserved">Rezervisana</string>
+    <string name="status_occupied">Zauzeta</string>
+    <string name="status_maintenance">Održavanje</string>
+    <string name="status_active">Aktivan</string>
+    <string name="status_expired">Istekao</string>
+    <string name="status_terminated">Raskinut</string>
+    <string name="status_pending">Na čekanju</string>
+    <string name="status_converted">Pretvorena</string>
+    <string name="status_cancelled">Otkazana</string>
 </resources>
