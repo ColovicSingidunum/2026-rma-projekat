@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="ink">#21252B</color>
     <color name="ink_dark">#1B1F23</color>
     <color name="brand">#61AFEF</color>
     <color name="brand_dark">#7EC1F5</color>
@@ -22,4 +23,5 @@
     <color name="status_warn_bg">#332B22</color>
     <color name="status_neutral">#8A93A3</color>
     <color name="status_neutral_bg">#2C313C</color>
+    <color name="divider">#3E4451</color>
 </resources>
