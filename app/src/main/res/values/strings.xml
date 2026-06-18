@@ -42,10 +42,24 @@
     <string name="action_confirm_payment">Potvrdi uplatu</string>
     <string name="rental_success">Zakup je aktiviran</string>
     <string name="action_view_rentals">Vidi moje zakupe</string>
+    <string name="section_rentals">Zakupi</string>
+    <string name="section_reservations">Rezervacije</string>
+    <string name="label_period">%1$s — %2$s</string>
     <string name="label_months_count">%1$d mes.</string>
+    <string name="action_extend">Produži</string>
+    <string name="action_terminate">Raskini</string>
+    <string name="action_cancel_reservation">Otkaži</string>
+    <string name="action_convert">Pretvori u zakup</string>
     <string name="dialog_extend_title">Produženje zakupa</string>
     <string name="dialog_extend_hint">Dodatni meseci</string>
+    <string name="dialog_terminate_title">Raskid zakupa</string>
+    <string name="dialog_terminate_message">Raskid uz proporcionalan refund. Nastaviti?</string>
+    <string name="empty_rentals">Nemate zakupa</string>
+    <string name="empty_reservations">Nemate rezervacija</string>
+    <string name="label_expires">Ističe: %1$s</string>
     <string name="action_ok">U redu</string>
+    <string name="action_cancel">Odustani</string>
+    <string name="action_confirm">Potvrdi</string>
     <string name="loading">Učitavanje…</string>
     <string name="error_generic">Došlo je do greške</string>
     <string name="error_network">Nema veze sa serverom</string>
@@ -58,6 +72,8 @@
     <string name="error_prezime_required">Unesite prezime</string>
     <string name="error_telefon_required">Unesite telefon</string>
     <string name="error_loading_units">Greška pri učitavanju jedinica</string>
+    <string name="error_loading_rentals">Greška pri učitavanju zakupa</string>
+    <string name="error_loading_reservations">Greška pri učitavanju rezervacija</string>
     <string name="action_retry">Pokušaj ponovo</string>
     <string name="cd_back">Nazad</string>
     <string name="label_filter_type">Filter po tipu</string>
@@ -87,4 +103,5 @@
     <string name="extend_success">Zakup je produžen</string>
     <string name="banner_offline_short">Offline — nema mreže</string>
     <string name="error_offline_action">Akcija nije moguća bez mreže</string>
+    <string name="login_prompt_rentals">Prijavite se da biste videli svoje zakupe i rezervacije.</string>
 </resources>
