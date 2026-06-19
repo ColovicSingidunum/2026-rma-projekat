@@ -28,6 +28,9 @@
         <activity
             android:name=".ui.rental.RentalFlowActivity"
             android:exported="false" />
+        <activity
+            android:name=".ui.account.ChangePasswordActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

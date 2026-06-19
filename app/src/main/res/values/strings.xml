@@ -23,6 +23,7 @@
     <string name="label_ac_no">Bez klime</string>
     <string name="empty_units">Nema slobodnih jedinica</string>
     <string name="banner_offline">Prikaz iz keša (nema mreže)</string>
+    <string name="action_logout">Odjava</string>
     <string name="action_login_menu">Prijava</string>
     <string name="action_my_rentals">Moji zakupi</string>
     <string name="title_unit_detail">Detalj jedinice</string>
@@ -92,6 +93,8 @@
     <string name="status_converted">Pretvorena</string>
     <string name="status_cancelled">Otkazana</string>
     <string name="catalog_subtitle">Slobodne jedinice</string>
+    <string name="account_guest">Niste prijavljeni</string>
+    <string name="account_logged">Prijavljeni: %1$s</string>
     <string name="reserve_done_action">Moji zakupi</string>
     <string name="detail_specs">Detalji jedinice</string>
     <string name="price_caption">Cena zakupa</string>
@@ -101,7 +104,23 @@
     <string name="label_surcharge">Doplata: %1$s</string>
     <string name="payment_summary_extend">Doplata %1$s za dodatnih %2$d mes.</string>
     <string name="extend_success">Zakup je produžen</string>
+    <string name="action_change_password">Promeni lozinku</string>
+    <string name="title_change_password">Promena lozinke</string>
+    <string name="hint_old_password">Trenutna lozinka</string>
+    <string name="hint_new_password">Nova lozinka</string>
+    <string name="hint_new_password_confirm">Potvrdi novu lozinku</string>
+    <string name="action_save_password">Sačuvaj lozinku</string>
+    <string name="change_password_success">Lozinka je promenjena</string>
+    <string name="error_password_mismatch">Lozinke se ne poklapaju</string>
     <string name="banner_offline_short">Offline — nema mreže</string>
     <string name="error_offline_action">Akcija nije moguća bez mreže</string>
     <string name="login_prompt_rentals">Prijavite se da biste videli svoje zakupe i rezervacije.</string>
+    <string name="account_status_guest">Niste prijavljeni</string>
+    <string name="account_status_logged">Prijavljeni ste kao\n%1$s</string>
+    <string name="account_info_title">Vaši podaci</string>
+    <string name="action_save_profile">Sačuvaj izmene</string>
+    <string name="profile_email_readonly">Email se ne može menjati</string>
+    <string name="profile_updated">Podaci su sačuvani</string>
+    <string name="error_loading_profile">Greška pri učitavanju podataka</string>
+    <string name="login_prompt_account">Prijavite se da biste videli i izmenili svoje podatke.</string>
 </resources>

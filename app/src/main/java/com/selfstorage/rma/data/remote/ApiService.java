@@ -1,8 +1,10 @@
 package com.selfstorage.rma.data.remote;
 
 import com.selfstorage.rma.data.remote.dto.AuthResponse;
+import com.selfstorage.rma.data.remote.dto.ChangePasswordRequest;
 import com.selfstorage.rma.data.remote.dto.ExtendRequest;
 import com.selfstorage.rma.data.remote.dto.LoginRequest;
+import com.selfstorage.rma.data.remote.dto.ProfileResponse;
 import com.selfstorage.rma.data.remote.dto.RegisterRequest;
 import com.selfstorage.rma.data.remote.dto.RentalRequest;
 import com.selfstorage.rma.data.remote.dto.RentalResponse;
@@ -10,6 +12,7 @@ import com.selfstorage.rma.data.remote.dto.ReservationRequest;
 import com.selfstorage.rma.data.remote.dto.ReservationResponse;
 import com.selfstorage.rma.data.remote.dto.UnitResponse;
 import com.selfstorage.rma.data.remote.dto.UnitTypeResponse;
+import com.selfstorage.rma.data.remote.dto.UpdateProfileRequest;
 
 import java.util.List;
 
@@ -31,6 +34,15 @@ public interface ApiService {
 
     @POST("api/auth/login")
     Call<AuthResponse> login(@Body LoginRequest body);
+
+    @PUT("api/auth/changepassword")
+    Call<Void> changePassword(@Body ChangePasswordRequest body);
+
+    @GET("api/auth/me")
+    Call<ProfileResponse> getProfile();
+
+    @PUT("api/auth/me")
+    Call<ProfileResponse> updateProfile(@Body UpdateProfileRequest body);
 
     @GET("api/unit-types")
     Call<List<UnitTypeResponse>> getUnitTypes();

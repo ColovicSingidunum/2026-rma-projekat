@@ -11,7 +11,7 @@ import com.selfstorage.rma.data.repo.AuthRepository;
 import com.selfstorage.rma.util.Resource;
 
 /**
- * ViewModel za ekrane prijave i registracije; prosleđuje pozive ka {@link AuthRepository}.
+ * Zajednički ViewModel za ekrane prijave i naloga; prosleđuje pozive ka {@link AuthRepository}.
  */
 public class AuthViewModel extends AndroidViewModel {
 
@@ -29,5 +29,18 @@ public class AuthViewModel extends AndroidViewModel {
     public LiveData<Resource<AuthResponse>> register(String email, String password, String ime,
                                                      String prezime, String telefon) {
         return repo.register(email, password, ime, prezime, telefon);
+    }
+
+    public LiveData<Resource<Void>> changePassword(String oldPassword, String newPassword) {
+        return repo.changePassword(oldPassword, newPassword);
+    }
+
+    public LiveData<Resource<com.selfstorage.rma.data.remote.dto.ProfileResponse>> getProfile() {
+        return repo.getProfile();
+    }
+
+    public LiveData<Resource<com.selfstorage.rma.data.remote.dto.ProfileResponse>> updateProfile(
+            String ime, String prezime, String telefon) {
+        return repo.updateProfile(ime, prezime, telefon);
     }
 }
