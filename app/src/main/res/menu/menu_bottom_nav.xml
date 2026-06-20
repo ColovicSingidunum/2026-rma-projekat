@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_catalog"
+        android:icon="@drawable/ic_tab_catalog"
+        android:title="@string/tab_catalog" />
+
+    <item
+        android:id="@+id/nav_rentals"
+        android:icon="@drawable/ic_tab_rentals"
+        android:title="@string/tab_rentals" />
+
+    <item
+        android:id="@+id/nav_account"
+        android:icon="@drawable/ic_tab_account"
+        android:title="@string/tab_account" />
+
+</menu>

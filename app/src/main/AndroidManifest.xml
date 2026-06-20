@@ -14,23 +14,30 @@
         android:theme="@style/Theme.SelfStorageRMA">
 
         <activity
-            android:name=".ui.auth.AuthActivity"
+            android:name=".ui.main.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
         <activity
             android:name=".ui.catalog.UnitDetailActivity"
             android:exported="false" />
 
         <activity
+            android:name=".ui.auth.AuthActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".ui.rental.RentalFlowActivity"
             android:exported="false" />
+
         <activity
             android:name=".ui.account.ChangePasswordActivity"
             android:exported="false" />
+
     </application>
 
 </manifest>

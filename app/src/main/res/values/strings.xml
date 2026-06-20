@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Self Storage</string>
+
     <string name="tab_login">Prijava</string>
     <string name="tab_register">Registracija</string>
     <string name="hint_email">Email</string>
@@ -14,6 +15,8 @@
     <string name="auth_subtitle">Iznajmljivanje skladišnih jedinica</string>
     <string name="error_fields_required">Popunite sva polja</string>
     <string name="error_login_failed">Neispravan email ili lozinka</string>
+
+    <string name="title_catalog">Dostupne jedinice</string>
     <string name="filter_all_types">Svi tipovi</string>
     <string name="label_floor">Sprat %1$d</string>
     <string name="label_unit_number">%1$s</string>
@@ -26,12 +29,14 @@
     <string name="action_logout">Odjava</string>
     <string name="action_login_menu">Prijava</string>
     <string name="action_my_rentals">Moji zakupi</string>
+
     <string name="title_unit_detail">Detalj jedinice</string>
     <string name="action_reserve">Rezerviši</string>
     <string name="action_rent_now">Zakupi odmah</string>
     <string name="label_status">Status: %1$s</string>
     <string name="label_type">Tip: %1$s</string>
     <string name="reserve_success">Jedinica rezervisana</string>
+
     <string name="title_rental_flow">Zakup jedinice</string>
     <string name="label_months">Broj meseci</string>
     <string name="label_base">Osnovica: %1$s</string>
@@ -43,6 +48,8 @@
     <string name="action_confirm_payment">Potvrdi uplatu</string>
     <string name="rental_success">Zakup je aktiviran</string>
     <string name="action_view_rentals">Vidi moje zakupe</string>
+
+    <string name="title_my_rentals">Moji zakupi</string>
     <string name="section_rentals">Zakupi</string>
     <string name="section_reservations">Rezervacije</string>
     <string name="label_period">%1$s — %2$s</string>
@@ -58,6 +65,7 @@
     <string name="empty_rentals">Nemate zakupa</string>
     <string name="empty_reservations">Nemate rezervacija</string>
     <string name="label_expires">Ističe: %1$s</string>
+
     <string name="action_ok">U redu</string>
     <string name="action_cancel">Odustani</string>
     <string name="action_confirm">Potvrdi</string>
@@ -65,6 +73,7 @@
     <string name="error_generic">Došlo je do greške</string>
     <string name="error_network">Nema veze sa serverom</string>
     <string name="error_auth_required">Morate biti prijavljeni da biste rezervisali ili zakupili jedinicu</string>
+
     <string name="error_email_required">Unesite email</string>
     <string name="error_email_invalid">Neispravan format email-a</string>
     <string name="error_password_required">Unesite lozinku</string>
@@ -72,16 +81,22 @@
     <string name="error_ime_required">Unesite ime</string>
     <string name="error_prezime_required">Unesite prezime</string>
     <string name="error_telefon_required">Unesite telefon</string>
+
     <string name="error_loading_units">Greška pri učitavanju jedinica</string>
     <string name="error_loading_rentals">Greška pri učitavanju zakupa</string>
     <string name="error_loading_reservations">Greška pri učitavanju rezervacija</string>
     <string name="action_retry">Pokušaj ponovo</string>
+
     <string name="cd_back">Nazad</string>
     <string name="label_filter_type">Filter po tipu</string>
+
     <string name="step_indicator">Korak %1$d / %2$d</string>
     <string name="action_back">Nazad</string>
+
     <string name="unit_unavailable">Ova jedinica trenutno nije dostupna</string>
+
     <string name="error_max_months">Ukupan broj meseci ne sme biti veći od %1$d</string>
+
     <string name="status_free">Slobodna</string>
     <string name="status_reserved">Rezervisana</string>
     <string name="status_occupied">Zauzeta</string>
@@ -92,6 +107,7 @@
     <string name="status_pending">Na čekanju</string>
     <string name="status_converted">Pretvorena</string>
     <string name="status_cancelled">Otkazana</string>
+
     <string name="catalog_subtitle">Slobodne jedinice</string>
     <string name="account_guest">Niste prijavljeni</string>
     <string name="account_logged">Prijavljeni: %1$s</string>
@@ -100,10 +116,12 @@
     <string name="price_caption">Cena zakupa</string>
     <string name="section_summary">Pregled</string>
     <string name="empty_catalog_hint">Trenutno nema slobodnih jedinica. Povucite nadole za osvežavanje.</string>
+
     <string name="label_extend_months">Dodatni meseci</string>
     <string name="label_surcharge">Doplata: %1$s</string>
     <string name="payment_summary_extend">Doplata %1$s za dodatnih %2$d mes.</string>
     <string name="extend_success">Zakup je produžen</string>
+
     <string name="action_change_password">Promeni lozinku</string>
     <string name="title_change_password">Promena lozinke</string>
     <string name="hint_old_password">Trenutna lozinka</string>
@@ -112,8 +130,16 @@
     <string name="action_save_password">Sačuvaj lozinku</string>
     <string name="change_password_success">Lozinka je promenjena</string>
     <string name="error_password_mismatch">Lozinke se ne poklapaju</string>
+
+    <string name="session_expired">Sesija je istekla. Prijavite se ponovo.</string>
+
     <string name="banner_offline_short">Offline — nema mreže</string>
     <string name="error_offline_action">Akcija nije moguća bez mreže</string>
+
+    <string name="tab_catalog">Jedinice</string>
+    <string name="tab_rentals">Moji zakupi</string>
+    <string name="tab_account">Nalog</string>
+    <string name="title_account">Nalog</string>
     <string name="login_prompt_rentals">Prijavite se da biste videli svoje zakupe i rezervacije.</string>
     <string name="account_status_guest">Niste prijavljeni</string>
     <string name="account_status_logged">Prijavljeni ste kao\n%1$s</string>

@@ -1,20 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Inspirisano temom "Atom One Dark" -->
+
+    <!-- Chrome (toolbar, bottom nav, account bar) -->
     <color name="ink">#21252B</color>
     <color name="ink_dark">#1B1F23</color>
+
+    <!-- Akcenat: One Dark plava -->
     <color name="brand">#61AFEF</color>
     <color name="brand_dark">#7EC1F5</color>
     <color name="on_brand">#1B1F23</color>
+
     <color name="primary">#61AFEF</color>
     <color name="primary_dark">#1B1F23</color>
     <color name="primary_light">#7EC1F5</color>
     <color name="accent">#61AFEF</color>
+
+    <!-- Površine i tekst -->
     <color name="background">#282C34</color>
     <color name="surface">#2C313C</color>
     <color name="text_primary">#ABB2BF</color>
     <color name="text_secondary">#8A93A3</color>
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
+
+    <!-- Statusi (One Dark sintaksne boje) -->
     <color name="status_free">#98C379</color>
     <color name="status_free_bg">#2B3327</color>
     <color name="status_busy">#E06C75</color>
@@ -23,6 +33,7 @@
     <color name="status_warn_bg">#332B22</color>
     <color name="status_neutral">#8A93A3</color>
     <color name="status_neutral_bg">#2C313C</color>
+
     <color name="divider">#3E4451</color>
     <color name="banner_offline_bg">#332B22</color>
     <color name="banner_offline_text">#E5C07B</color>
